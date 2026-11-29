@@ -6,7 +6,7 @@ membuat ular makin panjang dan makin cepat. Menabrak dinding atau ekor
 sendiri berarti game over — tekan tombol joystick untuk main lagi.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://youtube.com/shorts/0lu1F-o5ia4
 
 ## Komponen
 
