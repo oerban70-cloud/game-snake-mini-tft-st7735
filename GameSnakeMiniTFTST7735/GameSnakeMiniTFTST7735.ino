@@ -1,4 +1,9 @@
 /*
+ * Video YouTube (Short): https://youtube.com/shorts/0lu1F-o5ia4
+ * Channel: Sagalana — https://www.youtube.com/@sagalana8347
+ */
+
+/*
  * Game Snake Mini — ESP32 + TFT ST7735 128x160 + Joystick KY-023
  *
  * Ular dikendalikan dengan joystick: dorong stik ke arah yang dituju,
